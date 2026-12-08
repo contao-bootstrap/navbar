@@ -2,6 +2,51 @@
 Changelog
 =========
 
+Unreleased
+----------
+
+3.0.5 (2026-12-08)
+------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/navbar/compare/3.0.4...3.0.5)
+
+### Changed
+
+ - Support doctrine/dbal 4. The minimum version of doctrine/dbal 3 is 3.10.
+ - Require netzmacht/contao-toolkit ^4.0.
+
+### Fixed
+
+ - Provide an `aria-label` for the navbar toggler ([#20](https://github.com/contao-bootstrap/navbar/issues/20))
+ - Render all prerendered link attributes of navigation items, e.g. `rel="noreferrer noopener"` of Contao and
+   `hreflang` and `aria-label` of terminal42/contao-changelanguage
+   ([#17](https://github.com/contao-bootstrap/navbar/issues/17))
+ - Do not encode `href` and `title` of navigation items twice
+ - Conflict with terminal42/escargot 1.6.0, which requires the Composer plugin terminal42/contao-build-tools
+   and aborts the installation.
+
+3.0.4 (2026-06-03)
+------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/navbar/compare/3.0.3...3.0.4)
+
+### Changed
+
+ - Require PHP 8.2 and Contao ^5.3, support Symfony 7.4.
+
+### Fixed
+
+ - Avoid "undefined array index" warnings.
+
+3.0.3 (2025-04-24)
+------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/navbar/compare/3.0.2...3.0.3)
+
+### Changed
+
+ - Require Contao ^4.13 or ^5.3.
+
 3.0.2 (2024-10-29)
 ------------------
 

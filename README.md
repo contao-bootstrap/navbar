@@ -4,7 +4,7 @@ Contao-Bootstrap Navigation
 [![Version](http://img.shields.io/packagist/v/contao-bootstrap/navbar.svg?style=for-the-badge&label=Latest)](http://packagist.org/packages/contao-bootstrap/navbar)
 [![GitHub issues](https://img.shields.io/github/issues/contao-bootstrap/navbar.svg?style=for-the-badge&logo=github)](https://github.com/contao-bootstrap/navbar/issues)
 [![License](http://img.shields.io/packagist/l/contao-bootstrap/navbar.svg?style=for-the-badge&label=License)](http://packagist.org/packages/contao-bootstrap/navbar)
-[![Build Status](https://img.shields.io/github/workflow/status/contao-bootstrap/navbar/contao-bootrap-navbar?logo=githubactions&logoColor=%23fff&style=for-the-badge)](https://github.com/contao-bootstrap/navbar/actions)
+[![Code Quality Diagnostics](https://img.shields.io/github/actions/workflow/status/contao-bootstrap/navbar/diagnostics.yml?branch=master&style=for-the-badge&logo=githubactions&logoColor=%23fff&label=Diagnostics)](https://github.com/contao-bootstrap/navbar/actions/workflows/diagnostics.yml)
 [![Downloads](http://img.shields.io/packagist/dt/contao-bootstrap/navbar.svg?style=for-the-badge&label=Downloads)](http://packagist.org/packages/contao-bootstrap/navbar)
 
 This extension provides Bootstrap integration into Contao.
@@ -66,7 +66,7 @@ class AppKernel
             new \Mvo\ContaoGroupWidget\MvoContaoGroupWidgetBundle(),
             new \Netzmacht\Html\NetzmachtHtmlBundle(),
             new \ContaoBootstrap\Core\ContaoBootstrapCoreBundle(),
-            new \ContaoBootstrap\Grid\ContaoBootstrapNavbarBundle()
+            new \ContaoBootstrap\Navbar\ContaoBootstrapNavbarBundle()
         ];
     }
 }
