@@ -62,6 +62,11 @@
       "ContaoBootstrap\\Navbar\\": "src/"
     }
   },
+  "autoload-dev": {
+    "psr-4": {
+      "ContaoBootstrap\\Navbar\\Tests\\": "tests/"
+    }
+  },
   "config": {
     "allow-plugins": {
       "contao-community-alliance/composer-plugin": true,
