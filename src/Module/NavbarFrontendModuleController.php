@@ -68,8 +68,9 @@ final class NavbarFrontendModuleController extends AbstractFrontendModuleControl
             $class = trim($class . ' navbar-expand-' . $model->bs_toggleableSize);
         }
 
-        $data['class']   = $class;
-        $data['modules'] = $modules;
+        $data['class']        = $class;
+        $data['modules']      = $modules;
+        $data['togglerLabel'] = $this->translator->trans('MSC.bs_navbarToggler', [], 'contao_default');
 
         return $data;
     }

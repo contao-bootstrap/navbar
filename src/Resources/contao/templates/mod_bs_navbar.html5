@@ -15,7 +15,7 @@
                 data-bs-target="#navbar-responsive-<?= $this->id ?>"
                 aria-controls="navbar-responsive-<?= $this->id ?>"
                 aria-expanded="false"
-                aria-label="<?= $this->togglerLabel ?>">
+                aria-label="<?= \Contao\StringUtil::specialchars($this->togglerLabel) ?>">
             <span class="navbar-toggler-icon"></span>
         </button>
     <?php endif; ?>
